@@ -1,0 +1,4 @@
+/* zh-Hant */
+
+"NSPhotoLibraryUsageDescription" = "AiryGallery 會在這台裝置上分析你的照片，找出重複、相似、模糊的照片、截圖和大型影片。照片不會被上傳。";
+"NSPhotoLibraryAddUsageDescription" = "AiryGallery 需要照片圖庫權限，才能把清理的項目移到「最近刪除」。";

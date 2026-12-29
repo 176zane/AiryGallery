@@ -1,0 +1,2 @@
+"NSPhotoLibraryUsageDescription" = "AiryGallery analyzes your photos on this device to find duplicates, similar shots, blurry photos, screenshots, and large videos. Photos are never uploaded.";
+"NSPhotoLibraryAddUsageDescription" = "AiryGallery needs photo library access to move cleaned items to Recently Deleted.";

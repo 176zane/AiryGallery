@@ -1,0 +1,4 @@
+/* de */
+
+"NSPhotoLibraryUsageDescription" = "AiryGallery analysiert deine Fotos auf diesem Gerät, um Duplikate, ähnliche Aufnahmen, unscharfe Fotos, Screenshots und große Videos zu finden. Fotos werden nie hochgeladen.";
+"NSPhotoLibraryAddUsageDescription" = "AiryGallery benötigt Zugriff auf die Fotomediathek, um bereinigte Objekte nach „Zuletzt gelöscht“ zu verschieben.";

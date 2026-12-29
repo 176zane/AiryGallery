@@ -1,0 +1,58 @@
+{
+  "name": "SwiftyIssued",
+  "version": "0.1.0",
+  "summary": "AT工作室下发模块.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/ATiOSGroup/SwiftyIssued",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "liyang": "18616562401@163.com"
+  },
+  "source": {
+    "git": "https://github.com/ATiOSGroup/SwiftyIssued.git",
+    "tag": "0.1.0"
+  },
+  "static_framework": true,
+  "platforms": {
+    "ios": "13.0"
+  },
+  "default_subspecs": "Core",
+  "subspecs": [
+    {
+      "name": "Core",
+      "dependencies": {
+        "SwifterKnife": [
+
+        ],
+        "SwiftyTiger": [
+
+        ],
+        "SwiftyNetwork": [
+
+        ],
+        "AppsFlyerFramework": [
+          "6.15.3"
+        ],
+        "BDASignalSDK": [
+          "1.0.5"
+        ]
+      },
+      "source_files": "SwiftyIssued/Classes/Core/*"
+    },
+    {
+      "name": "IAP",
+      "dependencies": {
+        "SwiftyIssued/Core": [
+
+        ],
+        "SwiftyIAP": [
+
+        ]
+      },
+      "source_files": "SwiftyIssued/Classes/IAP/*"
+    }
+  ]
+}

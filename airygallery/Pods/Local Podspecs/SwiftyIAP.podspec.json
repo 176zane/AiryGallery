@@ -1,0 +1,30 @@
+{
+  "name": "SwiftyIAP",
+  "version": "0.1.0",
+  "summary": "AT工作室订阅模块.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/liyang/SwiftyIssued",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "liyang": "18616562401@163.com"
+  },
+  "source": {
+    "git": "https://github.com/liyang/SwiftyIssued.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "11.0"
+  },
+  "source_files": "SwiftyIAP/Classes/**/*",
+  "dependencies": {
+    "SwiftyNetwork": [
+
+    ],
+    "SwiftyTiger": [
+
+    ]
+  }
+}

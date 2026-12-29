@@ -1,0 +1,6 @@
+framework module SwiftyNetwork {
+  umbrella header "SwiftyNetwork-umbrella.h"
+
+  export *
+  module * { export * }
+}

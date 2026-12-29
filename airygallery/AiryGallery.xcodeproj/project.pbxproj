@@ -1,0 +1,768 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6681F0A3E6186BE5DC2E7CA8 /* Pods_AiryGallery_dis.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AADF286ADFA298C5CD202069 /* Pods_AiryGallery_dis.framework */; };
+		81B79C988B0569C2D224BC60 /* Pods_AiryGallery_dev.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8B5E2886BD382A736263AA82 /* Pods_AiryGallery_dev.framework */; };
+		B6CB092930A2C14E0011226D /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = B6CB092830A2C14E0011226D /* FirebaseAnalyticsCore */; };
+		B6CB092B30A2C1570011226D /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = B6CB092A30A2C1570011226D /* FirebaseCrashlytics */; };
+		B6CB092D30A2C15F0011226D /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = B6CB092C30A2C15F0011226D /* FirebaseAnalytics */; };
+		B6CB092F30A2C1650011226D /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = B6CB092E30A2C1650011226D /* FirebaseRemoteConfig */; };
+		B6CB093130A2C19D0011226D /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = B6CB093030A2C19D0011226D /* FirebaseAnalytics */; };
+		B6CB093330A2C1A20011226D /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = B6CB093230A2C1A20011226D /* FirebaseCore */; };
+		B6CB093530A2C1AA0011226D /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = B6CB093430A2C1AA0011226D /* FirebaseCrashlytics */; };
+		B6CB093730A2C1B10011226D /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = B6CB093630A2C1B10011226D /* FirebaseRemoteConfig */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		439FE58F2ED805F9B29A585D /* Pods-AiryGallery_dev.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AiryGallery_dev.debug.xcconfig"; path = "Target Support Files/Pods-AiryGallery_dev/Pods-AiryGallery_dev.debug.xcconfig"; sourceTree = "<group>"; };
+		71BC63AC33C67CC6DD8F1150 /* Pods-AiryGallery_dis.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AiryGallery_dis.debug.xcconfig"; path = "Target Support Files/Pods-AiryGallery_dis/Pods-AiryGallery_dis.debug.xcconfig"; sourceTree = "<group>"; };
+		8B5E2886BD382A736263AA82 /* Pods_AiryGallery_dev.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AiryGallery_dev.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AADF286ADFA298C5CD202069 /* Pods_AiryGallery_dis.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AiryGallery_dis.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B643F304307E252D00BE5F7C /* AiryGallery_dis.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AiryGallery_dis.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B68740723078E80B00B0FB67 /* AiryGallery_dev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AiryGallery_dev.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0C07B9708111730A208C2A /* Pods-AiryGallery_dev.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AiryGallery_dev.release.xcconfig"; path = "Target Support Files/Pods-AiryGallery_dev/Pods-AiryGallery_dev.release.xcconfig"; sourceTree = "<group>"; };
+		D86B977FBBAAB81412C58F7E /* Pods-AiryGallery_dis.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AiryGallery_dis.release.xcconfig"; path = "Target Support Files/Pods-AiryGallery_dis/Pods-AiryGallery_dis.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B643F306307E252E00BE5F7C /* Exceptions for "AiryGallery" folder in "AiryGallery_dis" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Other/Dev/GoogleService-Info.plist",
+				Other/Dev/Info.plist,
+				Other/Dis/Info.plist,
+			);
+			target = B643F2FD307E252D00BE5F7C /* AiryGallery_dis */;
+		};
+		B68740843078E80D00B0FB67 /* Exceptions for "AiryGallery" folder in "AiryGallery_dev" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Other/Dev/Info.plist,
+				"Other/Dis/GoogleService-Info.plist",
+				Other/Dis/Info.plist,
+			);
+			target = B68740713078E80B00B0FB67 /* AiryGallery_dev */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B68740743078E80B00B0FB67 /* AiryGallery */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B68740843078E80D00B0FB67 /* Exceptions for "AiryGallery" folder in "AiryGallery_dev" target */,
+				B643F306307E252E00BE5F7C /* Exceptions for "AiryGallery" folder in "AiryGallery_dis" target */,
+			);
+			explicitFolders = (
+				General/Lottie,
+			);
+			path = AiryGallery;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B643F2FF307E252D00BE5F7C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6CB093130A2C19D0011226D /* FirebaseAnalytics in Frameworks */,
+				B6CB093530A2C1AA0011226D /* FirebaseCrashlytics in Frameworks */,
+				B6CB093330A2C1A20011226D /* FirebaseCore in Frameworks */,
+				6681F0A3E6186BE5DC2E7CA8 /* Pods_AiryGallery_dis.framework in Frameworks */,
+				B6CB093730A2C1B10011226D /* FirebaseRemoteConfig in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B687406F3078E80B00B0FB67 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6CB092B30A2C1570011226D /* FirebaseCrashlytics in Frameworks */,
+				81B79C988B0569C2D224BC60 /* Pods_AiryGallery_dev.framework in Frameworks */,
+				B6CB092D30A2C15F0011226D /* FirebaseAnalytics in Frameworks */,
+				B6CB092930A2C14E0011226D /* FirebaseAnalyticsCore in Frameworks */,
+				B6CB092F30A2C1650011226D /* FirebaseRemoteConfig in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1C4055B4E9106AC10949EC76 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8B5E2886BD382A736263AA82 /* Pods_AiryGallery_dev.framework */,
+				AADF286ADFA298C5CD202069 /* Pods_AiryGallery_dis.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5EE033954E7DEE8154778C53 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				439FE58F2ED805F9B29A585D /* Pods-AiryGallery_dev.debug.xcconfig */,
+				BB0C07B9708111730A208C2A /* Pods-AiryGallery_dev.release.xcconfig */,
+				71BC63AC33C67CC6DD8F1150 /* Pods-AiryGallery_dis.debug.xcconfig */,
+				D86B977FBBAAB81412C58F7E /* Pods-AiryGallery_dis.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		B68740693078E80B00B0FB67 = {
+			isa = PBXGroup;
+			children = (
+				B68740743078E80B00B0FB67 /* AiryGallery */,
+				B68740733078E80B00B0FB67 /* Products */,
+				5EE033954E7DEE8154778C53 /* Pods */,
+				1C4055B4E9106AC10949EC76 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		B68740733078E80B00B0FB67 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B68740723078E80B00B0FB67 /* AiryGallery_dev.app */,
+				B643F304307E252D00BE5F7C /* AiryGallery_dis.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B643F2FD307E252D00BE5F7C /* AiryGallery_dis */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B643F301307E252D00BE5F7C /* Build configuration list for PBXNativeTarget "AiryGallery_dis" */;
+			buildPhases = (
+				8E433FD8961E009FEEA65749 /* [CP] Check Pods Manifest.lock */,
+				B643F2FE307E252D00BE5F7C /* Sources */,
+				B643F2FF307E252D00BE5F7C /* Frameworks */,
+				B643F300307E252D00BE5F7C /* Resources */,
+				357128AC23B5A356012EF044 /* [CP] Embed Pods Frameworks */,
+				7338030D9621A0EB94333C00 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B68740743078E80B00B0FB67 /* AiryGallery */,
+			);
+			name = AiryGallery_dis;
+			productName = AiryGallery;
+			productReference = B643F304307E252D00BE5F7C /* AiryGallery_dis.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B68740713078E80B00B0FB67 /* AiryGallery_dev */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B68740853078E80D00B0FB67 /* Build configuration list for PBXNativeTarget "AiryGallery_dev" */;
+			buildPhases = (
+				01FF0496D3EB0AFB1B5C4542 /* [CP] Check Pods Manifest.lock */,
+				B687406E3078E80B00B0FB67 /* Sources */,
+				B687406F3078E80B00B0FB67 /* Frameworks */,
+				B68740703078E80B00B0FB67 /* Resources */,
+				6C747BA4D614FD95E067454F /* [CP] Embed Pods Frameworks */,
+				D1D49AE956A77ABE4A0C697E /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B68740743078E80B00B0FB67 /* AiryGallery */,
+			);
+			name = AiryGallery_dev;
+			productName = AiryGallery;
+			productReference = B68740723078E80B00B0FB67 /* AiryGallery_dev.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B687406A3078E80B00B0FB67 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					B68740713078E80B00B0FB67 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+				};
+			};
+			buildConfigurationList = B687406D3078E80B00B0FB67 /* Build configuration list for PBXProject "AiryGallery" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hant",
+				ja,
+				ko,
+				fr,
+				es,
+				de,
+				pt,
+				ru,
+				it,
+				ar,
+			);
+			mainGroup = B68740693078E80B00B0FB67;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B6CB092730A2C0C20011226D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B68740733078E80B00B0FB67 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B68740713078E80B00B0FB67 /* AiryGallery_dev */,
+				B643F2FD307E252D00BE5F7C /* AiryGallery_dis */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B643F300307E252D00BE5F7C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B68740703078E80B00B0FB67 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		01FF0496D3EB0AFB1B5C4542 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AiryGallery_dev-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		357128AC23B5A356012EF044 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dis/Pods-AiryGallery_dis-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dis/Pods-AiryGallery_dis-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dis/Pods-AiryGallery_dis-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6C747BA4D614FD95E067454F /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dev/Pods-AiryGallery_dev-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dev/Pods-AiryGallery_dev-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dev/Pods-AiryGallery_dev-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		7338030D9621A0EB94333C00 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dis/Pods-AiryGallery_dis-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dis/Pods-AiryGallery_dis-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dis/Pods-AiryGallery_dis-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8E433FD8961E009FEEA65749 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AiryGallery_dis-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D1D49AE956A77ABE4A0C697E /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dev/Pods-AiryGallery_dev-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dev/Pods-AiryGallery_dev-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AiryGallery_dev/Pods-AiryGallery_dev-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B643F2FE307E252D00BE5F7C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B687406E3078E80B00B0FB67 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B643F302307E252D00BE5F7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71BC63AC33C67CC6DD8F1150 /* Pods-AiryGallery_dis.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AiryGallery/Other/Dis/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AiryGallery;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "AiryGallery needs photo library access to move cleaned items to Recently Deleted.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "AiryGallery analyzes your photos on this device to find duplicates, similar shots, blurry photos, screenshots, and large videos. Photos are never uploaded.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Allow tracking to improve features and provide a better experience.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.airy.gallery.at;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B643F303307E252D00BE5F7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D86B977FBBAAB81412C58F7E /* Pods-AiryGallery_dis.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AiryGallery/Other/Dis/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AiryGallery;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "AiryGallery needs photo library access to move cleaned items to Recently Deleted.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "AiryGallery analyzes your photos on this device to find duplicates, similar shots, blurry photos, screenshots, and large videos. Photos are never uploaded.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Allow tracking to improve features and provide a better experience.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.airy.gallery.at;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B68740863078E80D00B0FB67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 439FE58F2ED805F9B29A585D /* Pods-AiryGallery_dev.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JM72M7Y2SH;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"COCOAPODS=1",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AiryGallery/Other/Dev/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AiryGallery;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "AiryGallery needs photo library access to move cleaned items to Recently Deleted.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "AiryGallery analyzes your photos on this device to find duplicates, similar shots, blurry photos, screenshots, and large videos. Photos are never uploaded.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Allow tracking to improve features and provide a better experience.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.as.face.attest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited) DEVELOPMENT";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B68740873078E80D00B0FB67 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BB0C07B9708111730A208C2A /* Pods-AiryGallery_dev.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JM72M7Y2SH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AiryGallery/Other/Dev/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AiryGallery;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "AiryGallery needs photo library access to move cleaned items to Recently Deleted.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "AiryGallery analyzes your photos on this device to find duplicates, similar shots, blurry photos, screenshots, and large videos. Photos are never uploaded.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Allow tracking to improve features and provide a better experience.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.as.face.attest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B68740883078E80D00B0FB67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = JM72M7Y2SH;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B68740893078E80D00B0FB67 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = JM72M7Y2SH;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B643F301307E252D00BE5F7C /* Build configuration list for PBXNativeTarget "AiryGallery_dis" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B643F302307E252D00BE5F7C /* Debug */,
+				B643F303307E252D00BE5F7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B687406D3078E80B00B0FB67 /* Build configuration list for PBXProject "AiryGallery" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B68740883078E80D00B0FB67 /* Debug */,
+				B68740893078E80D00B0FB67 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B68740853078E80D00B0FB67 /* Build configuration list for PBXNativeTarget "AiryGallery_dev" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B68740863078E80D00B0FB67 /* Debug */,
+				B68740873078E80D00B0FB67 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B6CB092730A2C0C20011226D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 11.15.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B6CB092830A2C14E0011226D /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6CB092730A2C0C20011226D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		B6CB092A30A2C1570011226D /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6CB092730A2C0C20011226D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		B6CB092C30A2C15F0011226D /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6CB092730A2C0C20011226D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		B6CB092E30A2C1650011226D /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6CB092730A2C0C20011226D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		B6CB093030A2C19D0011226D /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6CB092730A2C0C20011226D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		B6CB093230A2C1A20011226D /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6CB092730A2C0C20011226D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		B6CB093430A2C1AA0011226D /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6CB092730A2C0C20011226D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		B6CB093630A2C1B10011226D /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6CB092730A2C0C20011226D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B687406A3078E80B00B0FB67 /* Project object */;
+}

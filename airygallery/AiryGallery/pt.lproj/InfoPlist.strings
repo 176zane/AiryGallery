@@ -1,0 +1,4 @@
+/* pt */
+
+"NSPhotoLibraryUsageDescription" = "O AiryGallery analisa as suas fotografias neste dispositivo para encontrar duplicados, fotografias semelhantes, fotografias desfocadas, capturas de ecrã e vídeos grandes. As fotografias nunca são enviadas.";
+"NSPhotoLibraryAddUsageDescription" = "O AiryGallery precisa de acesso à fototeca para mover os itens limpos para Eliminados recentemente.";

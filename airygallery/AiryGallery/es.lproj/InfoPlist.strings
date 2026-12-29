@@ -1,0 +1,4 @@
+/* es */
+
+"NSPhotoLibraryUsageDescription" = "AiryGallery analiza tus fotos en este dispositivo para encontrar duplicados, fotos similares, fotos borrosas, capturas de pantalla y vídeos grandes. Las fotos nunca se suben.";
+"NSPhotoLibraryAddUsageDescription" = "AiryGallery necesita acceso a la fototeca para mover los elementos limpiados a Eliminados recientemente.";

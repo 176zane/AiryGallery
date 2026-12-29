@@ -1,0 +1,6 @@
+framework module SwiftyIssued {
+  umbrella header "SwiftyIssued-umbrella.h"
+
+  export *
+  module * { export * }
+}

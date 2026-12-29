@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Fabric</key>
+	<dict>
+		<key>APIKey</key>
+		<string>3c1bbb7ac2ac96414d854d3ccf5f2cb5d69104ab</string>
+		<key>Kits</key>
+		<array>
+			<dict>
+				<key>KitInfo</key>
+				<dict/>
+				<key>KitName</key>
+				<string>Crashlytics</string>
+			</dict>
+			<dict>
+				<key>KitInfo</key>
+				<dict/>
+				<key>KitName</key>
+				<string>Answers</string>
+			</dict>
+		</array>
+	</dict>
+	<key>FabricShell</key>
+	<string>3c1bbb7ac2ac96414d854d3ccf5f2cb5d69104ab d099e1be7136513da339f25a1497c2fde220f01a6760cac8b014dd41e28444fd</string>
+	<key>BM</key>
+	<string>com.missu.geo</string>
+	<key>debug_signature_id</key>
+	<string>77633769-e8c4-4fbd-bbea-f1b7a733ebb2</string>
+	<key>release_signature_id</key>
+	<string>f07f83d1-4895-4a5c-8f6f-b27758ecfffe</string>
+	<key>debug_pp_specifier</key>
+	<string>MissUDev</string>
+	<key>release_pp_specifier</key>
+	<string>MissUAd_Hoc</string>
+	<key>teamID</key>
+	<string>UJPHJMLLGP</string>
+	<key>projectName</key>
+	<string>MeGoFind</string>
+	<key>workspacePath</key>
+	<string>/Users/missu/project/missuTrunk/MeGoFind/MeGoFind.xcworkspace</string>
+</dict>
+</plist>

@@ -1,0 +1,424 @@
+# =====================================================================
+# 类名混淆配置文件（AiryGallery）
+# ---------------------------------------------------------------------
+# 左侧（key）   : 五个库（SwifterKnife / SwiftyTiger / SwiftyNetwork /
+#                SwiftyIssued / SwiftyIAP）
+#                以及主工程 Common / General 里声明的类型
+#                （class / struct / enum / protocol / typealias）
+# 右侧（value） : 对应的德语类名。只用 ASCII（ae / oe / ue / ss），
+#                避免变音符号导致 Objective-C 桥接或编译失败。
+#
+# 注意：
+#   1. 配套脚本 scripts/obfuscate_classes.py 会读取此文件，
+#      在 Pods/SwifterKnife、Pods/SwiftyTiger、Pods/SwiftyNetwork、
+#      Pods/SwiftyIssued、Pods/SwiftyIAP
+#      以及 AiryGallery/ 主工程目录中，对所有 .swift / .h / .m 文件
+#      做"按整词边界 (\b)"的一次性替换，避免相互覆盖。
+#      Common / General 的调用点分散在整个主工程，所以扫描 AiryGallery/，
+#      不能只扫这两个文件夹。
+#   2. 文件名保持不变。Swift 不要求文件名等于类名，
+#      CocoaPods 的 .pbxproj 也不需要更新。
+#   3. 替换执行后，不要再次执行 `pod install`，否则原始库源码会被还原。
+#      建议执行后立即提交 Pods/ 目录的改动。
+#   4. 下面这些嵌套类型故意不映射。脚本是全工程整词替换，
+#      它们和系统类型同名，改了会把 UIKit 调用一起改坏：
+#        - State   （UIControl.State，另外 Pods 里还有 KeyboardObserver.State）
+#        - Style   （UIBlurEffect.Style / UIActivityIndicatorView.Style）
+#        - RemoteConfig（FirebaseRemoteConfig.RemoteConfig，SwiftyIssued 里同名类不改）
+#        - Name    （Notification.Name / KeyboardEvent.Name，BuyChannelSource.Name 不改）
+#        - Result  （Swift.Result，收据校验里的嵌套 Result 不改）
+#        - Category（SwifterKnife KeyPath.Category，RemoteConfig.Category 不改）
+#        - Record  （主工程 Statistics.Record，RemoteConfig.Record 不改）
+#        - Key     （RemoteConfig.Key 是元组别名，和大量 Key 标识符重名）
+# =====================================================================
+
+codes:
+
+  # ========== SwifterKnife · 启动 / 全局工具类 ==========
+  App: Anwendung
+  Tiger: Raubkatze                     # SwiftyTiger 入口枚举
+  Console: Konsole
+  Haptic: Haptik
+  Random: Zufall
+  Randomizable: ZufaelligMachbar
+  Regex: RegulaererAusdruck
+  SandBox: Sandkasten
+  Folder: Ordner
+  Screen: Bildschirm
+  Then: Danach
+
+  # ========== SwifterKnife · 基础视图 (UIView 子类) ==========
+  AspectFitContainer: BehaelterSeitenverhaeltnis
+  AspectFitView: AnsichtSeitenverhaeltnis
+  FitVImageView: BildAnsichtVertikalPassend
+  FitHImageView: BildAnsichtHorizontalPassend
+  CarouselView: KarussellAnsicht
+  CarouselViewCell: KarussellZelle
+  ATPageView: SeitenAnsichtAT
+  ATPageViewDelegate: SeitenAnsichtDelegatAT
+  GradientControl: VerlaufSteuerelement
+  GradientLabel: VerlaufBeschriftung
+  ShapeView: FormAnsicht
+  GrowingTextView: WachsendeTextAnsicht
+  PlaceholderTextView: PlatzhalterTextAnsicht
+  LinearFlowView: LinearflussAnsicht
+  NormalStackView: NormaleStapelAnsicht
+  NewButton: NeueSchaltflaeche
+  PaddingButton: AbstandSchaltflaeche
+  PaddingLabel: AbstandBeschriftung
+  PairView: PaarAnsicht
+  ToupleView: TupelAnsicht
+  PopContainer: AufklappBehaelter
+  RatingControl: BewertungSteuerelement
+  RoundedLayer: GerundeteSchicht
+  RoundedView: GerundeteAnsicht
+  RectCorner: RechteckEcke
+  ScrollStackView: RollStapelAnsicht
+  SeparatorView: TrennAnsicht
+  SudokuView: SudokuAnsicht
+  TextField: TextFeldSK
+  Input: EingabeSK
+  VirtualView: VirtuelleAnsicht
+
+  # ========== SwifterKnife · UI 适配 / 屏幕 ==========
+  PixelAligment: PixelAusrichtung
+  CGFloatConvertable: CGFloatUmwandelbar
+  SwiftyAdaptable: SwiftyAnpassbar
+  ScreenAdaptor: BildschirmAnpasser
+  BaseDesignable: BasisGestaltbar
+  UIDesignable: UIGestaltbar
+  UIDesignReference: UIGestaltReferenz
+  UIDesigner: UIGestalter
+  ScreenLogLevel: BildschirmProtokollStufe
+  LogViewController: ProtokollSteuerung
+  OptionsViewController: OptionenSteuerung
+  SKWindow: SKFenster
+  SKS: SKHelfer
+  SKConstraintMaker: SKEinschraenkungsBauer
+  ConstraintSupport: EinschraenkungStuetz
+  SKSOptionHandler: SKOptionsVerwalter
+  SKCaseCell: SKFallZelle
+
+  # ========== SwifterKnife · 富文本 / 排版 ==========
+  Attributes: TextAttribute
+  AttributedStringBuilder: AttributTextBauer
+
+  # ========== SwifterKnife · Promise / 异步 ==========
+  Promise: Versprechen
+  Promises: VersprechenSammlung
+  PromiseError: VersprechenFehler
+  IndexError: IndexFehler
+  ExecutionContext: AusfuehrungKontext
+  InvalidatableQueue: UngueltigmachbareWarteschlange
+  StepError: SchrittFehler
+  AnyPromise: BeliebigesVersprechen
+  VoidPromise: LeeresVersprechen
+  BoolPromise: BoolVersprechen
+  IntPromise: IntVersprechen
+  StringPromise: ZeichenVersprechen
+  DataPromise: DatenVersprechen
+  DictPromise: VerzeichnisVersprechen
+  ArrayPromise: FeldVersprechen
+  JSONPromise: JSONVersprechen
+  SomeValue: IrgendeinWert
+
+  # ========== SwifterKnife · SwiftyJSON ==========
+  JSON: JSONObjekt
+  JSONError: JSONObjektFehler
+  JSONType: JSONObjektTyp
+  JSONKey: JSONObjektSchluessel
+  JSONSubscriptType: JSONObjektIndexTyp
+  JSONRawIndex: JSONObjektRohIndex
+
+  # ========== SwifterKnife · 容器 / 数据结构 ==========
+  Stack: Stapel
+  Queue: Warteschlange
+  Deque: DoppelEndeWarteschlange
+  WeakBox: SchwacheSchachtel
+  WeakProxy: SchwacherStellvertreter
+  WrapContainerType: HuellenBehaelterTyp
+  WrapCollection: HuellenSammlung
+  WrapDictionary: HuellenVerzeichnis
+  WeakArray: SchwachesFeld
+  WeakSet: SchwacheMenge
+  WeakDictionary: SchwachesVerzeichnis
+
+  # ========== SwifterKnife · 实用工具 ==========
+  KeyboardEvent: TastaturEreignis
+  KeyboardObserver: TastaturBeobachter
+  SyncLimiter: SyncBegrenzer
+  TimedLimiter: ZeitBegrenzer
+  CountedLimiter: ZaehlBegrenzer
+  DebouncedLimiter: EntprellBegrenzer
+  Clamping: Klemmung
+  Trimed: Beschnitten
+  StashClosure: VerwahrAbschluss
+  Stash1Closure: VerwahrAbschlussEins
+  Stash2Closure: VerwahrAbschlussZwei
+  ResultBuilder: ErgebnisBauer
+  ArrayBuilder: FeldBauer
+  Chain: KetteThen
+  TouchPosition: BeruehrPosition
+  TargetAction: ZielAktion
+  Selectable: Auswaehlbar
+  SelectableManager: AuswaehlbarVerwalter
+  Reusable: Wiederverwendbar
+  BatchUpdatable: StapelAktualisierbar
+  OptionalType: OptionalTyp
+  OptionalInitType: OptionalInitTyp
+  Associable: Assoziierbar
+  AssociationPolicy: AssoziationPolitik
+  AssociationKey: AssoziationSchluessel
+  XConfiguration: ErweiterteKonfiguration
+  XConfigurationInitializable: ErweiterteKonfigurationInitialisierbar
+
+  # ========== SwifterKnife · 国际化 ==========
+  Language: Sprache
+  Lan: SprKuerzel
+  LocalizedKey: LokalisierterSchluessel
+  LocalizedKeyRepresentable: LokalisierterSchluesselDarstellbar
+
+  # ========== SwifterKnife · typealias ==========
+  Position: PunktPosition
+  ATImageLabel: ATBildBeschriftung
+  ATLabelImage: ATBeschriftungBild
+  ATDupleView: ATDoppelAnsicht
+  ATLabels: ATBeschriftungen
+  ImageLabel: BildBeschriftungSK
+  LabelImage: BeschriftungBildSK
+  DupleView: DoppelAnsichtSK
+  Labels: BeschriftungPaarSK
+  ViewsBuilder: AnsichtenBauer
+  ConstraintBuilder: EinschraenkungenBauer
+  SFEdgeInsets: SFKantenEinfuegungen
+
+  # ========== SwiftyTiger · 核心入口 / 配置 ==========
+  ATT: AppVerfolgung
+
+  # ========== SwiftyTiger · ATExtended 命名空间 ==========
+  ATExtension: ATErweiterung
+  ATExtended: ATErweitert
+
+  # ========== SwiftyTiger · 数据模型 ==========
+  BaseModel: BasisModell
+  BasicModel: GrundModell
+  TigerModel1: TigerModellEins
+  TigerModel2: TigerModellZwei
+  TigerModel3: TigerModellDrei
+  TigerModel4: TigerModellVier
+  TigerModel5: TigerModellFuenf
+  TigerModel6: TigerModellSechs
+  TigerModel10: TigerModellZehn
+
+  # ========== SwiftyTiger · 数据库 / 持久化 ==========
+  Database: Datenbank
+  Binding: BindungBD
+  PrimaryKey: PrimaerschluesselBD
+  Results: ErgebnisseTiger
+  DBCompatibility: DBKompatibilitaet
+  DBCompatible: DBKompatibel
+  DBSupport: DBStuetz
+  DBModel: DBModell
+  DBRecord: DBDatensatz
+  JobHandlResult: AufgabenErgebnis
+  JobHandleable: AufgabeHandhabbar
+  Worker: ArbeiterTiger
+  Task: AufgabeTiger
+
+  # ========== SwiftyTiger · 工具 ==========
+  KVStore: SchluesselWertSpeicher
+  KeyChain: SchluesselKette
+
+  # ========== SwiftyNetwork · 协议 / 服务 ==========
+  ServiceType: DienstTyp
+  AppIDProvider: AppIDAnbieter
+  ServiceInternalError: DienstInternerFehler
+  LogOptions: ProtokollOptionen
+
+  # ========== SwiftyNetwork · 请求 / 响应 ==========
+  Provider: Anbieter
+  Response: Antwort
+  GomoError: GomoFehler
+  Header: Kopfzeile
+  Cancellable: Abbrechbar
+  CancellableToken: AbbrechToken
+
+  # ========== SwiftyNetwork · 加密 / 设备 ==========
+  HMAC: HMACAuthentifikator
+  Crypto: Krypto
+  Device: NetzGeraet                      # SwiftyTiger.Device 与 SwiftyNetwork.Device 共用此映射
+
+  # =====================================================================
+  # SwiftyIssued
+  # ---------------------------------------------------------------------
+  # 下面这些同名类型故意不映射，原因写在文件头部：
+  #   RemoteConfig / Name / Category / Record / Key
+  # Utils 同时是 SwiftyIssued 和 SwiftyIAP 里的枚举，共用这一条。
+  # PurchaseResult 同时是 SwiftyIAP 的枚举和主工程 IAP.swift 里的枚举，
+  # 整词替换会把两处一起改掉，名字仍然一一对应，能编译。
+  # =====================================================================
+
+  # ========== SwiftyIssued · 买量 ==========
+  AFDevKey: AFEntwicklerSchluessel
+  BuyChannelSource: KaufkanalQuelle
+  BuyChannelUserModel: KaufkanalNutzerModell
+  BuyChannelResult: KaufkanalErgebnis
+  BuyChannelRecognizer: KaufkanalErkenner
+  AFUserInfo: AFNutzerInfo
+  AFBuyChannel: AFKaufkanal
+  IPUserInfo: IPNutzerInfo
+  UserType: IPNutzerArt                   # IPUserInfo.UserType
+  IPBuyChannel: IPKaufkanal
+  SelfUserInfo: SelbstNutzerInfo
+  SelfEvent: SelbstEreignis
+  SelfBuyChannel: SelbstKaufkanal
+
+  # ========== SwiftyIssued · 下发入口 ==========
+  FirebaseUserProperty: FirebaseNutzerEigenschaft
+  FirebaseSDKServiceProtocol: FirebaseSDKDienstProtokoll
+  IssuedDelegate: AusgabeDelegat
+  Issued: Ausgabe
+  RecognizeRequestTimeOut: ErkennungsZeitlimit
+  IssuedData: AusgabeDaten
+  SelfParam: SelbstParameter               # RemoteConfig.SelfParam
+  Way: KonfigWeg                           # RemoteConfig.Way，工程里没有别的 Way 类型
+  ConfService: KonfigDienst
+
+  # ========== SwiftyIssued · 自研配置 ==========
+  SelfConfigName: SelbstKonfigName
+  SelfConfigCompletion: SelbstKonfigAbschluss
+  SelfConfig: SelbstKonfig
+  SelfConfigStatus: SelbstKonfigStatus
+
+  # ========== SwiftyIssued · 服务 ==========
+  ServiceBase: DienstBasis
+  VrfService: PruefDienst
+  ElephantService: ElefantDienst
+  ServiceConfigable: DienstKonfigurierbar
+  ServiceConfig: DienstKonfig              # SwiftyIssued 的类与 SwiftyIAP 的枚举共用
+  VrfServiceConfig: PruefDienstKonfig
+  SelfBuyChannelConfig: SelbstKaufkanalKonfig
+  ElephantServiceConfig: ElefantDienstKonfig
+  IPBuyChannelConfig: IPKaufkanalKonfig
+  Utils: Hilfsmittel                       # SwiftyIssued.Utils 与 SwiftyIAP.Utils 共用
+
+  # =====================================================================
+  # SwiftyIAP
+  # =====================================================================
+
+  # ========== SwiftyIAP · 支付服务 ==========
+  IPayliteConfig: IPayliteKonfig
+  IPayliteService: IPayliteDienst
+  PaygatewayConfig: ZahlTorKonfig
+  PaygatewayService: ZahlTorDienst
+  ReceiptRecord: BelegDatensatz
+
+  # ========== SwiftyIAP · 支付队列 / 商品 ==========
+  PurchaseParam: KaufParameter
+  _PurchaseResult: InternKaufErgebnis
+  _RestoreResult: InternWiederherstellErgebnis
+  PaymentQueueControllerDelegate: ZahlWarteschlangeDelegat
+  PaymentQueueController: ZahlWarteschlangeSteuerung
+  ProductsInfoController: ProduktInfoSteuerung
+  QueryRequest: ProduktAbfrage             # ProductsInfoController.QueryRequest
+
+  # ========== SwiftyIAP · 收据 ==========
+  ReceiptInfo: BelegInfo
+  ReceiptStatus: BelegStatus
+  iTunesConfig: iTunesKonfig
+  iTunesService: iTunesDienst
+  AppleReceiptValidator: AppleBelegPruefer
+  ReceiptRefreshRequest: BelegAuffrischAnfrage
+  ReceiptItem: BelegPosten
+  VerifyPurchaseResult: KaufPruefErgebnis
+  VerifySubscriptionResult: AboPruefErgebnis
+  VerifyMixedResult: MischPruefErgebnis
+  Receipts: Belege
+  SubscriptionItem: AboPosten
+
+  # ========== SwiftyIAP · 购买入口 ==========
+  EventType: KaufEreignisArt               # SwiftyIAP 内 fileprivate
+  ProductType: ProduktArt
+  _ValidateResult: InternPruefErgebnis
+  PurchaseInfo: KaufInfo
+  PurchasePhase: KaufPhase
+  PurchasePhaseClosure: KaufPhaseAbschluss
+  PurchasePhaseDetailClosure: KaufPhaseDetailAbschluss
+  PurchaseResult: KaufErgebnis             # 同时改主工程 IAP.PurchaseResult
+  PurchaseCompletionClosure: KaufFertigAbschluss
+  PurchaseCompletionDetailClosure: KaufFertigDetailAbschluss
+  RestoreResult: WiederherstellErgebnis
+  QueryProductsResult: ProduktAbfrageErgebnis
+  PaymentConfigClosure: ZahlKonfigAbschluss
+  ProductIDRepresentable: ProduktIDDarstellbar
+  PurchasableUnit: KaufbareEinheit
+  SwiftyIAP: SwiftyEinkauf                 # 只改类型名，import SwiftyIAP 不会被改
+  IDs: KaufKennungen                       # 购买匹配用的局部 typealias
+  Pair: KaufPaar                           # 购买匹配用的局部 typealias
+
+  # =====================================================================
+  # 主工程 AiryGallery/Common 与 AiryGallery/General
+  # ---------------------------------------------------------------------
+  # 这里列出这两个目录里声明的类型。嵌套类型只要标识符足够具体也一并列入。
+  # 已经在上面 Pods 章节出现的标识符（RoundedLayer / RectCorner / App 等）
+  # 不再重复，复用同一条规则。
+  #
+  # 不映射的嵌套名：
+  #   State  — LocalPlayer.State，但 Pods 源码里有 UIControl.State
+  #   Style  — HUD.MaskView.Style，但同文件有 UIBlurEffect.Style
+  # =====================================================================
+
+  # ========== Common · Base ==========
+  AIViewController: KISichtSteuerung
+  BarButtonItem: LeistenSchaltflaeche
+  BaseViewController: BasisSichtSteuerung
+  NavigationController: NavigationSteuerung
+  NavigationPopGuard: NavigationPopWaechter
+  BaseView: BasisAnsicht
+  BaseControl: BasisSteuerelement
+  BaseTableCell: BasisTabellenZelle
+  BaseCollectionCell: BasisSammlungsZelle
+
+  # ========== Common · 主题 / 格式 / 统计 ==========
+  Theme: Thema
+  Color: Farbe                            # Theme.Color
+  Font: Schrift                           # Theme.Font；不会命中 UIFont
+  Metric: Masszahl                        # Theme.Metric
+  Formatters: Formatierer
+  CleanTrack: BereinigungSpur
+  HomeEntrance: StartEingang              # CleanTrack.HomeEntrance
+  CleanEntrance: BereinigungEingang       # CleanTrack.CleanEntrance
+
+  # ========== Common · 相册 / 播放 ==========
+  PhotoLibraryPermission: FotobibliothekBerechtigung
+  PhotoLibraryMonitor: FotobibliothekWaechter
+  AssetImageLoader: BildAssetLader
+  AssetVideoPlayer: VideoAssetSpieler
+  LocalPlayer: LokalerSpieler
+  LocalPlayerView: LokaleSpielerAnsicht
+
+  # ========== Common · 视图 ==========
+  CreativeNoticeController: KreativHinweisSteuerung
+  Kind: ArtTyp                            # CreativeNoticeController.Kind
+  BlurBottomView: UnschaerfeUntenAnsicht
+  ImgFirstGradientButton: BildZuerstVerlaufSchaltflaeche
+  GradientButton: VerlaufSchaltflaeche
+  Priority: Vorrang                       # GradientButton.Priority
+  Dimension: Abmessung                    # GradientButton.Dimension
+  BorderButton: RandSchaltflaeche
+  BorderOneButton: RandEinsSchaltflaeche
+  ToastView: ToastAnsicht
+
+  # ========== Common · HUD ==========
+  HUD: SchwebendeAnzeige
+  MaskView: MaskenAnsicht
+  Loading: Ladevorgang                    # HUD.Loading
+  TipsView: HinweisAnsicht
+  IconTipsView: SymbolHinweisAnsicht
+  Tips: Hinweise                          # HUD.Tips；Position 复用上面的 PunktPosition
+
+  # ========== General ==========
+  Environment: LaufzeitUmgebung           # App.Environment（App+Add.swift）
+  OverlayKeyWindowPresenter: SchluesselFensterPraesentator
+  Link: Verknuepfung
+  Lotties: LottieAnimationen

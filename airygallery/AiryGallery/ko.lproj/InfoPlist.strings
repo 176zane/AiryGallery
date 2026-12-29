@@ -1,0 +1,4 @@
+/* ko */
+
+"NSPhotoLibraryUsageDescription" = "AiryGallery는 중복 사진, 비슷한 사진, 흐린 사진, 스크린샷, 큰 동영상을 찾기 위해 이 기기에서 사진을 분석합니다. 사진은 업로드되지 않습니다.";
+"NSPhotoLibraryAddUsageDescription" = "AiryGallery가 정리한 항목을 '최근 삭제된 항목'으로 옮기려면 사진 보관함 접근이 필요합니다.";

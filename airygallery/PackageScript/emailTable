@@ -1,0 +1,58 @@
+<html>
+	<head>
+		<meta http-equiv='Content-Type' content='text/html; charset=utf-8' />
+		<style>
+			table{border-right:1px solid #ccc;border-bottom:1px solid #ccc}
+			table td{border-left:1px solid #ccc;border-top:1px solid #ccc;padding-left:8px;padding-right:8px;}
+			*{font-size:14px; }
+			.important_text{color:#369; font-weight: bold;}
+			.log_info{color:#000; }
+			.normal_info{color:#666; }
+			.maintitle{font-size: 18px;}
+			.title{background-color:#369; border:1px solid #369; color:#fff}
+		</style>
+	</head>
+	<body>
+		<table style='line-height:28px' cellpadding='0' cellspacing='0' width='800'>
+			<tr>
+				<td align='center' rowspan='7' class='maintitle' width='50%'>LuckyLife
+				<br/>
+				     <img margin:auto;" src="{12}"/>
+				</td>
+				<td class='normal_info' width='25%'><a style="font-weight:bold;color: #ff637e">{11}</a></td>
+				<td width='25%'><span class='important_text'>{-1}</span></td>
+
+			</tr>
+		</table>
+
+		<table style='line-height:28px;margin-top:10px;' cellpadding='0' cellspacing='0'  width='800'>
+			<tr>
+				<td class='normal_info' width='25%'>渠道</td>
+				<td class='important_text' width='75%'><a href='{6}'>{10}</a></td>
+			</tr>
+			<tr>
+				<td class='normal_info' width='25%'>VersionCode</td>
+				<td width='75%' class='important_text'>{1}</td>
+			</tr>
+			<tr>
+				<td class='normal_info' width='25%'>VersionName</td>
+				<td width='75%' class='important_text'>{2}</td>
+			</tr>
+			<tr>
+				<td class='normal_info' width='25%'>打包日期</td>
+				<td width='75%'>{3}</td>
+			</tr>
+			<tr>
+				<td class='normal_info' width='25%'>文件大小</td>
+				<td width='75%'>{4}</td>
+			</tr>
+			<tr>
+				<td class='normal_info' width='25%'><a style="font-weight:bold;color: #ff637e">测试建议</a></td>
+				<td width='75%' style="font-weight:bold;color: #ff637e"><a>{7}</a></td>
+			</tr>
+		</table>
+		<table style='line-height:28px;margin-top:10px;' cellpadding='0' cellspacing='0'  width='800'>
+		{5}
+		</table>
+	</body>
+</html>

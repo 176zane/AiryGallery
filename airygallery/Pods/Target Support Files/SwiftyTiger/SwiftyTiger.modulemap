@@ -1,0 +1,6 @@
+framework module SwiftyTiger {
+  umbrella header "SwiftyTiger-umbrella.h"
+
+  export *
+  module * { export * }
+}

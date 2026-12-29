@@ -1,0 +1,27 @@
+{
+  "name": "SwiftyTiger",
+  "version": "0.2.3",
+  "summary": "AT工作室统计模块",
+  "description": "'AT工作室统计模块'",
+  "homepage": "https://github.com/ATiOSGroup/SwiftyTiger",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "liyang": "18616562401@163.com"
+  },
+  "source": {
+    "git": "https://github.com/ATiOSGroup/SwiftyTiger.git",
+    "tag": "0.2.3"
+  },
+  "platforms": {
+    "ios": "11.0"
+  },
+  "source_files": "SwiftyTiger/Classes/**/*",
+  "dependencies": {
+    "Alamofire": [
+
+    ]
+  }
+}

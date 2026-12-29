@@ -1,0 +1,72 @@
+# Uncomment the next line to define a global platform for your project
+# platform :ios, '9.0'
+
+
+# Uncomment the next line to define a global platform for your project
+source 'https://github.com/CocoaPods/Specs.git'
+source 'https://github.com/ATiOSGroup/ATSpecs.git'
+
+platform :ios, '15.0'
+
+use_frameworks!
+
+def commonPods
+  
+  pod 'SwiftyUserDefaults'
+  pod 'YYKit', :git => 'https://github.com/CoderLouie/YYKit.git', :branch => 'swift'
+  pod 'SnapKit', :git => 'https://github.com/CoderLouie/SnapKit.git', :branch => 'my_source'
+  pod 'lottie-ios'
+
+
+  pod 'SwifterKnife', :git => 'https://github.com/CoderLouie/SwifterKnife.git', :branch => 'develop'
+
+  pod 'SwiftyTiger', :git => 'https://github.com/ATiOSGroup/SwiftyTiger.git'
+  pod 'SwiftyNetwork', :git => 'https://github.com/ATiOSGroup/SwiftyNetwork.git'
+  pod 'SwiftyIAP', :git => 'https://github.com/ATiOSGroup/SwiftyIAP.git'
+  pod 'SwiftyIssued', :git => 'https://github.com/ATiOSGroup/SwiftyIssued.git', :branch => 'assistSPM_AF6.15.3'
+
+
+
+
+end
+
+target 'AiryGallery_dev' do
+  commonPods
+end
+
+target 'AiryGallery_dis' do
+  commonPods
+end
+
+
+
+
+post_install do |installer|
+  installer.generated_projects.each do |project|
+    project.targets.each do |target|
+      target.build_configurations.each do |config|
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+        # CocoaPods 的 Embed Frameworks 脚本需要 rsync 写入 DerivedData，沙盒开启会导致构建失败
+        config.build_settings['ENABLE_USER_SCRIPT_SANDBOXING'] = 'NO'
+      end
+    end
+  end
+
+  # YYKit swift 分支把三元运算写成了 a < b < c。
+  # 新版 Clang 会把它当成错误；pod install 会重新检出只读源码，所以在这里再改一次。
+  yytext_layout = File.join(__dir__, 'Pods/YYKit/YYKit/Text/Component/YYTextLayout.m')
+  if File.exist?(yytext_layout)
+    File.chmod(0644, yytext_layout)
+    source = File.read(yytext_layout)
+    patched = source
+      .gsub(
+        'fabs(left - point.y) < fabs(right - point.y) < (right ? prev : next)',
+        'fabs(left - point.y) < fabs(right - point.y) ? prev : next'
+      )
+      .gsub(
+        'fabs(left - point.x) < fabs(right - point.x) < (right ? prev : next)',
+        'fabs(left - point.x) < fabs(right - point.x) ? prev : next'
+      )
+    File.write(yytext_layout, patched) if patched != source
+  end
+end

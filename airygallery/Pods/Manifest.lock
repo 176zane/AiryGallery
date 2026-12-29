@@ -1,0 +1,132 @@
+PODS:
+  - Alamofire (5.11.1)
+  - AppsFlyerFramework (6.15.3):
+    - AppsFlyerFramework/Main (= 6.15.3)
+  - AppsFlyerFramework/Main (6.15.3)
+  - BDASignalSDK (1.0.5)
+  - lottie-ios (4.6.0)
+  - SnapKit (5.7.1)
+  - SwifterKnife (0.3.0):
+    - SwifterKnife/Base (= 0.3.0)
+    - SwifterKnife/Extension (= 0.3.0)
+    - SwifterKnife/Issued (= 0.3.0)
+    - SwifterKnife/ScreenUtils (= 0.3.0)
+    - SwifterKnife/Tiger (= 0.3.0)
+    - SwifterKnife/Utility (= 0.3.0)
+    - SwifterKnife/Views (= 0.3.0)
+  - SwifterKnife/Base (0.3.0)
+  - SwifterKnife/Extension (0.3.0):
+    - SwifterKnife/Base
+  - SwifterKnife/Issued (0.3.0):
+    - SwifterKnife/ScreenUtils
+    - SwifterKnife/Tiger
+  - SwifterKnife/ScreenUtils (0.3.0):
+    - SwifterKnife/Base
+  - SwifterKnife/Tiger (0.3.0):
+    - SwifterKnife/Base
+  - SwifterKnife/Utility (0.3.0):
+    - SwifterKnife/ScreenUtils
+  - SwifterKnife/Views (0.3.0):
+    - SwifterKnife/Extension
+    - SwifterKnife/Utility
+  - SwiftyIAP (0.1.0):
+    - SwiftyNetwork
+    - SwiftyTiger
+  - SwiftyIssued (0.1.0):
+    - SwiftyIssued/Core (= 0.1.0)
+  - SwiftyIssued/Core (0.1.0):
+    - AppsFlyerFramework (= 6.15.3)
+    - BDASignalSDK (= 1.0.5)
+    - SwifterKnife
+    - SwiftyNetwork
+    - SwiftyTiger
+  - SwiftyNetwork (0.1.0):
+    - SwiftyTiger
+  - SwiftyTiger (0.2.3):
+    - Alamofire
+  - SwiftyUserDefaults (5.3.0)
+  - YYKit (1.0.9):
+    - YYKit/Core (= 1.0.9)
+  - YYKit/Core (1.0.9):
+    - YYKit/no-arc
+  - YYKit/no-arc (1.0.9)
+
+DEPENDENCIES:
+  - lottie-ios
+  - SnapKit (from `https://github.com/CoderLouie/SnapKit.git`, branch `my_source`)
+  - SwifterKnife (from `https://github.com/CoderLouie/SwifterKnife.git`, branch `develop`)
+  - SwiftyIAP (from `https://github.com/ATiOSGroup/SwiftyIAP.git`)
+  - SwiftyIssued (from `https://github.com/ATiOSGroup/SwiftyIssued.git`, branch `assistSPM_AF6.15.3`)
+  - SwiftyNetwork (from `https://github.com/ATiOSGroup/SwiftyNetwork.git`)
+  - SwiftyTiger (from `https://github.com/ATiOSGroup/SwiftyTiger.git`)
+  - SwiftyUserDefaults
+  - YYKit (from `https://github.com/CoderLouie/YYKit.git`, branch `swift`)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - Alamofire
+    - AppsFlyerFramework
+    - BDASignalSDK
+    - lottie-ios
+    - SwiftyUserDefaults
+
+EXTERNAL SOURCES:
+  SnapKit:
+    :branch: my_source
+    :git: https://github.com/CoderLouie/SnapKit.git
+  SwifterKnife:
+    :branch: develop
+    :git: https://github.com/CoderLouie/SwifterKnife.git
+  SwiftyIAP:
+    :git: https://github.com/ATiOSGroup/SwiftyIAP.git
+  SwiftyIssued:
+    :branch: assistSPM_AF6.15.3
+    :git: https://github.com/ATiOSGroup/SwiftyIssued.git
+  SwiftyNetwork:
+    :git: https://github.com/ATiOSGroup/SwiftyNetwork.git
+  SwiftyTiger:
+    :git: https://github.com/ATiOSGroup/SwiftyTiger.git
+  YYKit:
+    :branch: swift
+    :git: https://github.com/CoderLouie/YYKit.git
+
+CHECKOUT OPTIONS:
+  SnapKit:
+    :commit: 0f90dd7ed9973aee8e46540428e1b05936fb0e57
+    :git: https://github.com/CoderLouie/SnapKit.git
+  SwifterKnife:
+    :commit: 5a8afb82d6780125ff6c64a83ebfa15fa4307b70
+    :git: https://github.com/CoderLouie/SwifterKnife.git
+  SwiftyIAP:
+    :commit: 997f62987a933cd3793b8a22311f4de46f895ce7
+    :git: https://github.com/ATiOSGroup/SwiftyIAP.git
+  SwiftyIssued:
+    :commit: 67d6196afd3e8b9ac3f2dbaef68dcf76ebc28555
+    :git: https://github.com/ATiOSGroup/SwiftyIssued.git
+  SwiftyNetwork:
+    :commit: 8e251b72da4bb5bb1562a27d9a8a9d4e5c4e97c4
+    :git: https://github.com/ATiOSGroup/SwiftyNetwork.git
+  SwiftyTiger:
+    :commit: 4a9f507d27c4779d220e3b46b06d3cabf435063c
+    :git: https://github.com/ATiOSGroup/SwiftyTiger.git
+  YYKit:
+    :commit: e24f0b9c082b693fce13116f8070754b19b88db6
+    :git: https://github.com/CoderLouie/YYKit.git
+
+SPEC CHECKSUMS:
+  Alamofire: eec6cd8f73b242b59e34153a606a909eb9864b14
+  AppsFlyerFramework: ad7ff0d22aa36c7f8cc4f71a5424e19b89ccb8ae
+  BDASignalSDK: b5e1d85fafec4a7f79a37b7cfd34c8ac128785c3
+  lottie-ios: 8f959969761e9c45d70353667d00af0e5b9cadb3
+  SnapKit: e1b154fe1733d889bceb7d0862e9bca27bcb74a4
+  SwifterKnife: b1c989fe78b0ae4348d4d62971e5500fd84e3c98
+  SwiftyIAP: 99624bf7495aa5a5de376050df86339255458946
+  SwiftyIssued: b463d74ffee0d577cd345a187433d40e2282072b
+  SwiftyNetwork: a40b3abc58705cbccee5687c2a40336dd09205e8
+  SwiftyTiger: 4d5e631771748e16e8300491718f4ca790e2592a
+  SwiftyUserDefaults: 63f80248cf5bfb3458825d9a78f2eb7e1293a040
+  YYKit: c6dd78f76d7ac2d2f7939bddf7a1704c4f9b4186
+
+PODFILE CHECKSUM: 88909913f7c29d838198f893674a6c2e59d3f41a
+
+COCOAPODS: 1.16.2

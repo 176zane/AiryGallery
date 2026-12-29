@@ -1,0 +1,6 @@
+framework module SwiftyIAP {
+  umbrella header "SwiftyIAP-umbrella.h"
+
+  export *
+  module * { export * }
+}

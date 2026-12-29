@@ -1,0 +1,4 @@
+/* ja */
+
+"NSPhotoLibraryUsageDescription" = "AiryGallery は、重複写真、似た写真、ぼやけた写真、スクリーンショット、大きなビデオを見つけるため、このデバイス上で写真を分析します。写真がアップロードされることはありません。";
+"NSPhotoLibraryAddUsageDescription" = "AiryGallery は、整理した項目を「最近削除した項目」へ移すために写真へのアクセスが必要です。";

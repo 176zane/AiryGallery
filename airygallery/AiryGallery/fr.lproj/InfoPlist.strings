@@ -1,0 +1,4 @@
+/* fr */
+
+"NSPhotoLibraryUsageDescription" = "AiryGallery analyse vos photos sur cet appareil pour trouver les doublons, les photos similaires, les photos floues, les captures d'écran et les vidéos volumineuses. Les photos ne sont jamais envoyées.";
+"NSPhotoLibraryAddUsageDescription" = "AiryGallery a besoin d'accéder à la photothèque pour déplacer les éléments nettoyés vers Supprimés récemment.";

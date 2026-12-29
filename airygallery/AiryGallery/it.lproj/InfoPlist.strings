@@ -1,0 +1,4 @@
+/* it */
+
+"NSPhotoLibraryUsageDescription" = "AiryGallery analizza le foto su questo dispositivo per trovare duplicati, scatti simili, foto sfocate, screenshot e video di grandi dimensioni. Le foto non vengono mai caricate.";
+"NSPhotoLibraryAddUsageDescription" = "AiryGallery ha bisogno dell'accesso alla libreria foto per spostare gli elementi ripuliti in Eliminati di recente.";
